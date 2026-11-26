@@ -34,6 +34,13 @@ Sessions du 2026-11-10 au 2026-11-11 (API, auth, Turnstile, nuits autonomes, int
 - [[une-csp-du-premier-chargement-vaut-pour-toute-la-navigation-cote-client]]
 - [[une-mise-a-jour-atomique-porte-sa-condition-d-arret]]
 
+Session du 2026-11-26 (tout le cahier en périmètre, vague 1 de 7 agents parallèles, trois revues de sécurité) :
+
+- [[des-agents-paralleles-partagent-la-machine-pas-seulement-le-depot]]
+- [[un-test-ecrit-sans-etre-lance-est-un-brouillon]]
+- troisième occurrence de [[un-worktree-d-agent-part-de-main-pas-de-la-branche-courante]] (corollaire élargi : ADR et questions se réservent par plage)
+- la revue des coutures a encore payé : la purge (une branche) ignorait les tables des organisations et du compte d'athlète (deux autres branches), vu seulement à l'intégration
+
 ## Ce qui vaudrait d'être repris ailleurs
 
 - **Carte de décision interactive** pour un commanditaire : phases → points à trancher → options avec avantages, inconvénients et conséquences sur les autres phases. Chaque point est étiqueté « fixé par le cahier », « à décider » ou « proposition ». Synthèse imprimable, choix gardés dans l'appareil.

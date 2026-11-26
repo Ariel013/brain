@@ -35,4 +35,14 @@ retenu : **créer le worktree soi-même** (`git worktree add <chemin> -b
 <branche> dev`, lien vers `node_modules`) et donner son chemin à l'agent —
 plus aucun faux départ sur les trois lots suivants.
 
+**Troisième occurrence — FIBDA CONNECT, 2026-11-26.** Sept agents en worktree isolé,
+brief avec commit de base nommé (`f8c6d02`) et vérification en première commande :
+les six worktrees étaient sur `2f3a9cb` (`main`), les six agents l'ont vu et se sont
+recalés seuls. La règle a tenu. Mais le corollaire était incomplet : j'avais réservé
+une plage d'horodatage de migration par agent, **pas les numéros d'ADR ni de
+questions ouvertes**. Résultat : deux ADR-182, deux Q230, et Q260-263 d'un agent dans
+la plage Q250-280 d'un autre — renumérotation à la main avant l'intégration.
+**Corollaire élargi : toute suite numérotée partagée (migrations, ADR, questions,
+codes) se réserve par plage dans le brief, avant le lancement.**
+
 Voir [[nommer-la-copie-visee]], [[un-rapport-d-agent-est-une-piste-pas-un-fait]].

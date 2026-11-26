@@ -102,6 +102,12 @@ Un worktree d'agent se retire **dans la session où son lot est fusionné**. Ava
 de déclarer une branche « non fusionnée », chercher qui la contient
 → [[une-branche-se-dit-fusionnee-apres-avoir-cherche-qui-la-contient]].
 
+Une vague d'agents parallèles : au plus 4 qui codent à la fois, chacun ne lance que
+les tests des fichiers qu'il touche ; plages réservées dans le brief pour toute suite
+numérotée ; suite complète et e2e une seule fois, à l'intégration
+→ [[des-agents-paralleles-partagent-la-machine-pas-seulement-le-depot]],
+[[un-test-ecrit-sans-etre-lance-est-un-brouillon]].
+
 ## Ce qu'on ne fait jamais silencieusement
 
 - Modifier un schéma de base sans le signaler dans le rapport de tâche.

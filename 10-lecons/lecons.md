@@ -103,7 +103,9 @@ la moitié de ces règles ont été payées par un défaut parti en production.
 - [[ecrire-la-decision-avec-le-code]] — un ADR écrit après n'est jamais écrit
 - [[une-conclusion-consignee-devient-consigne]] — corriger le doc fait partie du correctif
 - [[un-rapport-d-agent-est-une-piste-pas-un-fait]] — un constat qui fonde une décision se revérifie à la source
-- [[un-worktree-d-agent-part-de-main-pas-de-la-branche-courante]] — nommer le commit de base dans le brief, le faire vérifier en première commande
+- [[un-worktree-d-agent-part-de-main-pas-de-la-branche-courante]] — nommer le commit de base dans le brief, le faire vérifier en première commande ; réserver par plage toute suite numérotée (migrations, ADR, questions)
+- [[des-agents-paralleles-partagent-la-machine-pas-seulement-le-depot]] — 7 suites complètes en parallèle : charge 125, tests en délai dépassé, un vrai 500 pris pour de la charge ; tests ciblés par agent, suite complète à l'intégration
+- [[un-test-ecrit-sans-etre-lance-est-un-brouillon]] — 4 specs e2e « écrites » sur 7 rouges à l'intégration, 3 testaient mal ; « écrit » ≠ « lancé N/N »
 - [[une-branche-se-dit-fusionnee-apres-avoir-cherche-qui-la-contient]] — 10 worktrees « non fusionnés dans dev » étaient tous contenus dans la branche de sprint : `git branch --contains` avant de conclure
 - [[avant-de-retirer-un-garde-fou-lister-ce-que-l-operation-ecrit]] — une borne retirée « parce que ce n'est pas le vecteur » rouvrait le registre des stupéfiants
 - [[des-tests-verts-ne-remplacent-pas-une-relecture-adverse]] — 8 constats élevés sur du code à 100 % de tests verts ; chaque constat reproduit, corrigé avec un test avant/après
