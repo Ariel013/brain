@@ -41,6 +41,16 @@ Session du 2026-11-26 (tout le cahier en périmètre, vague 1 de 7 agents parall
 - troisième occurrence de [[un-worktree-d-agent-part-de-main-pas-de-la-branche-courante]] (corollaire élargi : ADR et questions se réservent par plage)
 - la revue des coutures a encore payé : la purge (une branche) ignorait les tables des organisations et du compte d'athlète (deux autres branches), vu seulement à l'intégration
 
+Session du 2026-11-28 (vague 2 de 9 lots, parcours unique par numéro, relais WhatsApp, trois mises en ligne dont deux correctifs urgents) :
+
+- [[delivre-chez-le-fournisseur-ne-veut-pas-dire-recu]]
+- [[une-fonction-sql-redefinie-par-deux-branches-garde-la-derniere]]
+- [[une-donnee-posee-par-un-envoi-non-authentifie-est-une-proposition]]
+- seconde occurrence de [[des-agents-paralleles-partagent-la-machine-pas-seulement-le-depot]] (la règle existait, absente des briefs)
+- quatrième occurrence de [[lire-la-donnee-avant-l-hypothese]] (hypothèses fournies par moi)
+- seconde occurrence de [[un-lien-venu-d-une-donnee-se-controle-sur-l-adresse-resolue]] (liste blanche contre liste noire)
+- méthode qui a tenu : une revue de sécurité indépendante par lot, puis une contre-revue ciblée des correctifs ; elle a trouvé 4 bloquants que les tests verts et l'auto-revue des agents n'avaient pas vus
+
 ## Ce qui vaudrait d'être repris ailleurs
 
 - **Carte de décision interactive** pour un commanditaire : phases → points à trancher → options avec avantages, inconvénients et conséquences sur les autres phases. Chaque point est étiqueté « fixé par le cahier », « à décider » ou « proposition ». Synthèse imprimable, choix gardés dans l'appareil.

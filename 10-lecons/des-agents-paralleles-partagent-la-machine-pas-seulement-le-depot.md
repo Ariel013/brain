@@ -29,5 +29,7 @@ qui codent en même temps sur une machine de poste.
 seul : la correction de fiche en 500 était un vrai verrou tenu pendant un envoi
 SMTP, trouvé ensuite par la revue de sécurité.
 
+**Seconde occurrence (FIBDA CONNECT, 2026-11-28).** La règle était écrite depuis deux jours et je ne l'ai pas mise dans les briefs : huit agents, chacun avec `pnpm check` complet, charge jusqu'à 110 sur une machine de 8 cœurs et 7,6 Go (WSL, la moitié des 16 Go de l'hôte), trois passages perdus par lot, des lots de 3 à 4 heures. Corrigé en cours de route par une consigne envoyée à tous ; ce qui a vraiment marché : la phrase « tests ciblés seulement, liste-les dans ton rapport » **dans le brief initial**. Une règle du coffre qui n'entre pas dans le brief ne s'applique pas.
+
 Voir [[un-worktree-d-agent-part-de-main-pas-de-la-branche-courante]],
 [[un-rapport-d-agent-est-une-piste-pas-un-fait]], [[mesurer-l-outil-avant-de-conclure]].

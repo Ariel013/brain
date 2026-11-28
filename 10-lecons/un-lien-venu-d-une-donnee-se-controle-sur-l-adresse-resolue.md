@@ -23,4 +23,6 @@ nom, refuser toute adresse privée, de bouclage ou réservée (IPv4 et IPv6,
 contrôle à **chaque** redirection (et refuser https → http). Un filtre de
 texte n'est qu'un premier tamis.
 
+**Seconde occurrence, autre forme (FIBDA CONNECT, 2026-11-28).** Un filtre anti-hameçonnage des messages WhatsApp (textes composés avec un prénom saisi par le public) refusait les liens par **liste de terminaisons** et par motif « domaine suivi d'un séparateur ». La revue l'a fait tourner : `fibda-paiement.com.` (point final), `evil.ru`, `app.fibda.ci.evil.ru`, `x@evil.com/pay` et un domaine en pleine largeur passaient. Règle : un texte destiné à un lien cliquable se filtre en **liste blanche** après normalisation NFKC — retirer l'hôte exact autorisé, puis refuser tout ce qui ressemble encore à un domaine ou à un schéma.
+
 Voir [[le-client-n-est-jamais-une-autorite]], [[un-garde-fou-qui-compte-zero-par-invisibilite-n-est-pas-un-garde-fou]].

@@ -42,6 +42,8 @@ figées » (une règle voulue, devenue gênante). Chaque fois, un journal lu ou
 un message exact demandé a évité une correction à côté. Le journal serveur
 (`vercel logs`) compte comme « la donnée » au même titre que la base.
 
+**Quatrième occurrence (FIBDA CONNECT, 2026-11-28) — c'est moi qui ai fourni l'hypothèse.** Deux fois dans la même journée : « l'inscription simple marche sans numéro » (une décision écrite du 2026-11-23 l'interdisait déjà ; je ne l'avais pas relue), puis « l'email est dans le dossier Spam » (photo du dossier vide en retour). La règle vaut aussi pour mes propres explications : relire la décision ou la donnée avant d'affirmer, et dire « je n'ai pas vérifié » sinon. Voir [[delivre-chez-le-fournisseur-ne-veut-pas-dire-recu]].
+
 Voir aussi [[verifier-chaque-commit-du-decoupage]],
 [[un-rapport-d-agent-est-une-piste-pas-un-fait]],
 [[refuser-plutot-que-convertir]].

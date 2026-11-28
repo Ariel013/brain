@@ -2,7 +2,7 @@
 titre: Leçons apprises
 aliases: [Leçons, MOC Leçons]
 type: index
-maj: 2026-11-20
+maj: 2026-11-29
 ---
 
 # Leçons apprises
@@ -67,6 +67,7 @@ la moitié de ces règles ont été payées par un défaut parti en production.
 
 - [[casser-le-test-expres]] — un test de garde se prouve en le faisant échouer
 - [[regarder-l-application-fait-partie-de-la-recette]] — 480 tests verts, trois écrans blancs
+- [[delivre-chez-le-fournisseur-ne-veut-pas-dire-recu]] — « Délivré » chez Brevo, rien en boîte ni en spam chez Yahoo : les en-têtes (SPF, DKIM `d=`, DMARC) avant tout correctif ; prévoir un second canal
 - [[mesurer-l-outil-avant-de-conclure]] — un outil se vérifie dans le régime où on l'emploie
 - [[un-refus-qui-dit-comment-reussir-se-relit-avant-de-conclure-a-l-impossible]] — « Use plugin@marketplace format » lu comme un mur : l'impossibilité affirmée s'était propagée dans trois documents
 - [[une-sauvegarde-se-verifie-avant-de-detruire]] — la taille d'un fichier ne prouve rien
@@ -99,6 +100,7 @@ la moitié de ces règles ont été payées par un défaut parti en production.
 - [[l-inscription-a-une-offre-gratuite-se-fait-avant-l-adr]] — l'ADR écrit, le fournisseur exige un paiement
 - [[verifier-chaque-commit-du-decoupage]] — ne jamais affirmer ce qu'on n'a pas mesuré
 - [[nommer-la-copie-visee]] — `git -C <copie>` dès le second worktree ; une donnée de référence se lit dans la copie à jour
+- [[une-fonction-sql-redefinie-par-deux-branches-garde-la-derniere]] — deux lots parallèles `CREATE OR REPLACE` la même fonction : aucun conflit Git, la dernière migration efface l'autre ; lister les objets partagés, migration d'union + test par contributeur
 - [[chercher-avant-d-ecrire]] — grepper le domaine, pas le nom du fichier envisagé
 - [[ecrire-la-decision-avec-le-code]] — un ADR écrit après n'est jamais écrit
 - [[une-conclusion-consignee-devient-consigne]] — corriger le doc fait partie du correctif
@@ -136,6 +138,7 @@ la moitié de ces règles ont été payées par un défaut parti en production.
 - [[un-env-ne-se-source-pas-dans-le-shell]] — `. ./.env` a exécuté un mot de passe à espaces et l'a recopié dans l'erreur : `--env-file`, jamais le shell
 - [[une-collecte-se-propose-apres-avoir-lu-le-robots-txt]] — lecture d'un site proposée, interdite par son `robots.txt` : lire robots et conditions, préférer ce que le site envoie (alertes e-mail)
 - [[une-mise-a-jour-atomique-porte-sa-condition-d-arret]] — 30 échecs simultanés posaient 3 verrous : l'incrément était atomique, la condition d'arrêt était lue avant
+- [[une-donnee-posee-par-un-envoi-non-authentifie-est-une-proposition]] — « compléter les champs vides » avec numéro + date de naissance : un tiers devenait la personne à prévenir ; proposition à confirmer par un canal connu, et une proposition en attente n'occupe pas la case
 
 ---
 - [[un-secret-se-masque-par-sa-valeur-pas-par-le-nom-de-sa-cle]] — un filtre sur `x-api-key` a laissé passer `env.API_KEY` : afficher la structure, pas les valeurs
