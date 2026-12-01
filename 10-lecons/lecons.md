@@ -2,7 +2,7 @@
 titre: Leçons apprises
 aliases: [Leçons, MOC Leçons]
 type: index
-maj: 2026-11-29
+maj: 2026-11-30
 ---
 
 # Leçons apprises
@@ -61,6 +61,8 @@ la moitié de ces règles ont été payées par un défaut parti en production.
 - [[un-select-qui-agit-au-changement-agit-a-chaque-fleche]] — trois flèches au clavier ajoutaient trois nationalités ; un `<select>` porte une valeur, pas une action
 - [[un-indicatif-prerempli-dans-un-champ-telephone-est-ecrase-par-l-autoremplissage]] — « +229 » prérempli remplacé par le numéro proposé au clavier : inscrit sans indicatif ; liste séparée, `tel-national`, normalisation serveur
 - [[un-champ-qui-ne-s-envoie-qu-avec-entree-est-bloque-sur-telephone]] — terminal web : aucun moyen d'envoyer une commande au téléphone ; bouton visible, 16 px, tester au toucher
+- [[une-disposition-posee-par-script-existe-des-le-premier-rendu]] — CLS 0,669 et une section invisible : la pile de cartes se posait après le premier rendu et après les mesures du défilement ; la disposition JS s'écrit en CSS sous une classe posée par le `<head>`
+- [[un-clip-path-d-animation-se-retire-a-la-fin]] — coins gris carrés sous un portrait arrondi : le clip-path final de l'animation rognait l'ombre
 - [[une-demande-de-fermeture-se-lit-du-cote-du-public]] — « fermer les inscriptions » : l'agent coupait l'API, le visiteur aurait encore vu le formulaire ; livrer l'écran d'abord
 
 ## Vérifier
@@ -88,7 +90,8 @@ la moitié de ces règles ont été payées par un défaut parti en production.
 - [[un-peripherique-simule-par-les-tests-ne-voit-pas-l-en-tete-qui-l-interdit]] — selfie vert en e2e (fausse caméra), bloqué en ligne par `Permissions-Policy: camera=()`
 - [[un-champ-se-verifie-rempli-pas-vide]] — captures conformes, mais le texte saisi passait sous le « @ » décoratif : capturer chaque champ rempli, préfixe dans un groupe flex
 - [[un-en-tete-ajoute-par-les-tests-part-aussi-vers-les-tiers]] — `cf-connecting-ip` des e2e envoyé aussi à Cloudflare : le vrai widget échouait
-- [[un-texte-extrait-n-est-pas-un-texte-visible]] — CV « une page, textes présents », bas de colonne coupé par `overflow: hidden` : mesurer la hauteur dans le moteur de rendu
+- [[un-texte-extrait-n-est-pas-un-texte-visible]]
+- [[la-largeur-de-page-se-mesure-au-chargement-et-apres-defilement]] — « aucun débordement » mesuré après défilement ; 404 px au chargement sur 375 : le téléphone dézoomait le site depuis quatre versions — CV « une page, textes présents », bas de colonne coupé par `overflow: hidden` : mesurer la hauteur dans le moteur de rendu
 
 ## Git, release, agents
 
@@ -111,7 +114,7 @@ la moitié de ces règles ont été payées par un défaut parti en production.
 - [[une-branche-se-dit-fusionnee-apres-avoir-cherche-qui-la-contient]] — 10 worktrees « non fusionnés dans dev » étaient tous contenus dans la branche de sprint : `git branch --contains` avant de conclure
 - [[avant-de-retirer-un-garde-fou-lister-ce-que-l-operation-ecrit]] — une borne retirée « parce que ce n'est pas le vecteur » rouvrait le registre des stupéfiants
 - [[des-tests-verts-ne-remplacent-pas-une-relecture-adverse]] — 8 constats élevés sur du code à 100 % de tests verts ; chaque constat reproduit, corrigé avec un test avant/après
-- [[arreter-un-processus-par-son-pid-pas-par-un-motif]] — `pkill -f "next dev"; suite` s'est tué lui-même : la suite n'a jamais eu lieu (6 occurrences)
+- [[arreter-un-processus-par-son-pid-pas-par-un-motif]] — `pkill -f "next dev"; suite` s'est tué lui-même : la suite n'a jamais eu lieu (8 occurrences)
 
 ## Sécurité et résilience
 

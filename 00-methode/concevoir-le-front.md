@@ -75,4 +75,6 @@ Versions et installation : [[claude-code]].
 Voir [[amorce-nouveau-projet]], [[recette-avant-release]],
 [[une-fonctionnalite-invisible-est-absente]].
 
+Pièges d'interface animée payés en recette (Portfolio Den Loubota, 2026-11-30) : [[une-disposition-posee-par-script-existe-des-le-premier-rendu]], [[un-clip-path-d-animation-se-retire-a-la-fin]], [[la-largeur-de-page-se-mesure-au-chargement-et-apres-defilement]].
+
 Pièges de formulaire payés en recette (FIBDA CONNECT, 2026-11-10) : [[un-champ-conditionnel-masque-se-purge-il-ne-se-cache-pas]], [[un-select-qui-agit-au-changement-agit-a-chaque-fleche]], [[un-bouton-qui-apparait-sous-le-doigt-recoit-le-second-appui]].

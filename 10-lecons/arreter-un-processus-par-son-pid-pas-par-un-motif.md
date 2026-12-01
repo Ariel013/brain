@@ -61,6 +61,12 @@ Code 144, `git status` jamais affiché. Rien de perdu (relancé), mais la note
 existait et l'index n'avait pas été relu avant de coder, pour la troisième fois
 sur ce même motif.
 
+**Huitième occurrence — Portfolio Den Loubota, 2026-11-30.** Au moins six fois
+dans la même session : `pkill -f "astro preview --port 4329"; python3 …` ou
+`…; git status`. Code 144 à chaque fois ; deux fois, la mise à jour de la doc
+qui suivait n'a pas eu lieu, rattrapée seulement parce que `git status` ne la
+montrait pas. L'index des leçons n'avait pas été relu avant de coder.
+
 **Corollaire.** Remplacer `pkill` par `pgrep | xargs kill` ne change rien tant
 que le motif est dans la ligne. Le plus sûr : garder le PID au lancement
 (`cmd & echo $!`), ou arrêter dans une commande qui ne fait **que** ça, puis
