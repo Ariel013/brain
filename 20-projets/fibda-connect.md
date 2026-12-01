@@ -49,6 +49,8 @@ Session du 2026-11-28 (vague 2 de 9 lots, parcours unique par numéro, relais Wh
 - seconde occurrence de [[des-agents-paralleles-partagent-la-machine-pas-seulement-le-depot]] (la règle existait, absente des briefs)
 - quatrième occurrence de [[lire-la-donnee-avant-l-hypothese]] (hypothèses fournies par moi)
 - seconde occurrence de [[un-lien-venu-d-une-donnee-se-controle-sur-l-adresse-resolue]] (liste blanche contre liste noire)
+- [[en-zsh-une-variable-path-ecrase-le-path]] (2026-12-01, vérification après mise en ligne)
+- troisième occurrence de [[des-agents-paralleles-partagent-la-machine-pas-seulement-le-depot]] (2026-12-01 : 4 agents, mais suite complète encore dans le brief)
 - méthode qui a tenu : une revue de sécurité indépendante par lot, puis une contre-revue ciblée des correctifs ; elle a trouvé 4 bloquants que les tests verts et l'auto-revue des agents n'avaient pas vus
 
 ## Ce qui vaudrait d'être repris ailleurs

@@ -2,7 +2,7 @@
 titre: Leçons apprises
 aliases: [Leçons, MOC Leçons]
 type: index
-maj: 2026-11-30
+maj: 2026-12-01
 ---
 
 # Leçons apprises
@@ -110,6 +110,7 @@ la moitié de ces règles ont été payées par un défaut parti en production.
 - [[un-rapport-d-agent-est-une-piste-pas-un-fait]] — un constat qui fonde une décision se revérifie à la source
 - [[un-worktree-d-agent-part-de-main-pas-de-la-branche-courante]] — nommer le commit de base dans le brief, le faire vérifier en première commande ; réserver par plage toute suite numérotée (migrations, ADR, questions)
 - [[des-agents-paralleles-partagent-la-machine-pas-seulement-le-depot]] — 7 suites complètes en parallèle : charge 125, tests en délai dépassé, un vrai 500 pris pour de la charge ; tests ciblés par agent, suite complète à l'intégration
+- [[en-zsh-une-variable-path-ecrase-le-path]] — `path=/v1/…` puis `curl` introuvable : en zsh `path` est lié à `PATH` ; jamais `path`, `fpath`, `cdpath`, `manpath`, `status` comme nom de variable
 - [[un-test-ecrit-sans-etre-lance-est-un-brouillon]] — 4 specs e2e « écrites » sur 7 rouges à l'intégration, 3 testaient mal ; « écrit » ≠ « lancé N/N »
 - [[une-branche-se-dit-fusionnee-apres-avoir-cherche-qui-la-contient]] — 10 worktrees « non fusionnés dans dev » étaient tous contenus dans la branche de sprint : `git branch --contains` avant de conclure
 - [[avant-de-retirer-un-garde-fou-lister-ce-que-l-operation-ecrit]] — une borne retirée « parce que ce n'est pas le vecteur » rouvrait le registre des stupéfiants

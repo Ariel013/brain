@@ -31,5 +31,7 @@ SMTP, trouvé ensuite par la revue de sécurité.
 
 **Seconde occurrence (FIBDA CONNECT, 2026-11-28).** La règle était écrite depuis deux jours et je ne l'ai pas mise dans les briefs : huit agents, chacun avec `pnpm check` complet, charge jusqu'à 110 sur une machine de 8 cœurs et 7,6 Go (WSL, la moitié des 16 Go de l'hôte), trois passages perdus par lot, des lots de 3 à 4 heures. Corrigé en cours de route par une consigne envoyée à tous ; ce qui a vraiment marché : la phrase « tests ciblés seulement, liste-les dans ton rapport » **dans le brief initial**. Une règle du coffre qui n'entre pas dans le brief ne s'applique pas.
 
+**Troisième occurrence (FIBDA CONNECT, 2026-12-01).** Quatre agents (trois lots et la revue visuelle), au plafond de la règle, mais chacun encore avec `pnpm check` complet dans son brief : `pnpm check` rouge chez les agents par délais dépassés, charge autour de 25, et un `e2e:api` complet à l'intégration lancé pendant que la machine restait chargée, avec 52 échecs. Relancés seuls, il en restait 10, dont deux vrais (menu et libellé changés par le lot). Le plafond de 4 ne suffit pas si le brief demande encore la suite complète : **c'est la phrase du brief qui compte, pas le nombre d'agents**. Et la suite complète de l'intégration se lance machine au repos, agents terminés.
+
 Voir [[un-worktree-d-agent-part-de-main-pas-de-la-branche-courante]],
 [[un-rapport-d-agent-est-une-piste-pas-un-fait]], [[mesurer-l-outil-avant-de-conclure]].
