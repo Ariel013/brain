@@ -26,4 +26,9 @@ commentaire avec ses chiffres, puis attend ce fait. Son titre décrit le
 monde, jamais la formule. Une recette qui lit un nombre le recalcule à la
 main avant de cocher.
 
+**Seconde occurrence — FIBDA CONNECT, 2026-12-04.** Le test d'intégration
+de la billetterie attendait qu'un pass vendu en cours de compétition décompte
+ses quatre jours : il portait le défaut. Il a fallu le corriger avec le code
+→ [[une-reservation-retient-ce-qu-elle-a-pris]].
+
 Voir [[une-consigne-executable-se-redige-contre-le-code]], [[casser-le-test-expres]].

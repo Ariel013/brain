@@ -53,6 +53,14 @@ Session du 2026-11-28 (vague 2 de 9 lots, parcours unique par numéro, relais Wh
 - troisième occurrence de [[des-agents-paralleles-partagent-la-machine-pas-seulement-le-depot]] (2026-12-01 : 4 agents, mais suite complète encore dans le brief)
 - méthode qui a tenu : une revue de sécurité indépendante par lot, puis une contre-revue ciblée des correctifs ; elle a trouvé 4 bloquants que les tests verts et l'auto-revue des agents n'avaient pas vus
 
+Session du 2026-12-03 au 2026-12-04 (lot 3F résultats, billetterie selon les réponses de la FIBDA, pass entamé, formats réels des logiciels de bodybuilding et de strongman, mise en ligne `613f6bb4`) :
+
+- [[une-reservation-retient-ce-qu-elle-a-pris]]
+- seconde occurrence de [[lire-le-fichier-reel-avant-de-modeliser]] (contrat strongman supposé : zéro point lu, classeur complet avec coordonnées stocké)
+- seconde occurrence de [[un-test-se-borne-a-son-propre-jeu-de-donnees]] et de [[un-test-qui-porte-la-formule-la-protege]]
+- troisième occurrence de [[ce-que-l-ecran-promet-le-code-le-fait]]
+- méthode qui a tenu : QA et design en parallèle sur chaque lot, puis seconde passe design ciblée ; la QA a prouvé le correctif ReDoS en remettant l'ancien parseur (test non terminé en 180 s)
+
 ## Ce qui vaudrait d'être repris ailleurs
 
 - **Carte de décision interactive** pour un commanditaire : phases → points à trancher → options avec avantages, inconvénients et conséquences sur les autres phases. Chaque point est étiqueté « fixé par le cahier », « à décider » ou « proposition ». Synthèse imprimable, choix gardés dans l'appareil.

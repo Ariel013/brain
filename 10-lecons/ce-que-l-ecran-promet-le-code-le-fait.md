@@ -34,4 +34,10 @@ faute d'un vrai identifiant dans les données. Une étiquette qui affirme une
 nature (« ID », « vérifié », « date d'émission ») exige une donnée de cette
 nature, pas une valeur devinée.
 
+**Troisième occurrence — FIBDA CONNECT, 2026-12-03.** L'introduction de la
+page publique des résultats disait « les révisions précédentes restent visibles
+avec leur motif » ; l'écran n'affichait que la date et le motif, jamais les
+anciens classements. Relevé par la revue design en lisant le texte face à la
+page rendue ; texte corrigé, et l'API réduite à ce que l'écran montre.
+
 Voir aussi [[le-calcul-sort-de-l-ecran]], [[refuser-plutot-que-convertir]].

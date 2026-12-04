@@ -2,7 +2,7 @@
 titre: Leçons apprises
 aliases: [Leçons, MOC Leçons]
 type: index
-maj: 2026-12-01
+maj: 2026-12-04
 ---
 
 # Leçons apprises
@@ -37,6 +37,7 @@ la moitié de ces règles ont été payées par un défaut parti en production.
 - [[un-champ-conditionnel-masque-se-purge-il-ne-se-cache-pas]] — retirer la nationalité ivoirienne masquait région et commune, le récapitulatif les envoyait encore ; chaque règle d'affichage a sa purge
 - [[une-sous-requete-qualifie-la-colonne-exterieure]] — Drizzle écrit `"id"` dans un SELECT : la sous-requête le captait, compte faux sans erreur
 - [[une-sortie-verifiee-ne-se-remplace-que-par-une-sortie-verifiee]] — des PDF refusés sous charge avaient déjà écrasé les bons : nom d'essai, renommer si vérifié
+- [[une-reservation-retient-ce-qu-elle-a-pris]] — un pass vendu au jour 2 refusé « complet » à cause du jour 1 passé ; la vente fige les jours décomptés, l'annulation rend cette liste
 
 ## Frontières et architecture
 

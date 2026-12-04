@@ -28,4 +28,15 @@ bloquant du projet → [[recueillir-les-retours-de-l-utilisateur-reel]].
 travailler. Le modéliser sans l'avoir regardé, c'est modéliser sa propre
 supposition.
 
+**Seconde occurrence — FIBDA CONNECT, 2026-12-04.** L'import des résultats
+strongman reposait sur un contrat de classeur **supposé**. Lu dans le code de
+l'application, le vrai bouton d'export produisait un `.xls` que l'API lisait
+**sans aucun point**, que l'écran refusait par son extension, et l'API acceptait
+et stockait le classeur complet, avec téléphones et contacts d'urgence. Côté
+bodybuilding, l'exemple avait été tiré de la version Python, qui sert de
+secours : la version en service était un port TypeScript (identique à l'octet,
+par chance). Règle complétée : le fichier réel est celui que produit **la
+version en service** ; quand son code est accessible, l'exemple de test se
+génère **par ce code**, sur données fictives, hors de son dépôt.
+
 Voir aussi [[le-calcul-sort-de-l-ecran]], [[normaliser-a-la-lecture]].
